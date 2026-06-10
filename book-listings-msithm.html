@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Listings - MSITHM</title>
+    <link rel="stylesheet" href="header.css">
+    <style>
+        body { margin: 0; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f4f7fb; color: #1f1f1f; }
+        .page-header { padding: 2rem 1.5rem; text-align: center; background: #800000; color: #fff; box-shadow: 0 12px 28px rgba(0,0,0,0.12); }
+        .page-header h1 { margin: 0; font-size: clamp(1.9rem, 2.4vw, 2.8rem); letter-spacing: -0.03em; }
+        .page-header p { margin: 0.75rem auto 0; max-width: 760px; opacity: 0.9; line-height: 1.6; }
+        .content { max-width: 1320px; margin: 1.5rem auto 2rem; padding: 0 1.3rem; display: grid; gap: 1rem; }
+        .viewer-wrap { background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12); min-height: calc(100vh - 250px); }
+        .viewer-wrap object { width: 100%; height: 100%; display: block; }
+        .back-link { position: fixed; top: 20px; left: 20px; z-index: 1000; display: inline-flex; align-items: center; justify-content: center; width: fit-content; padding: 0.95rem 1.35rem; border-radius: 999px; background: #fff; border: 1px solid rgba(0,0,0,0.1); color: #800000; text-decoration: none; font-weight: 700; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .back-link:hover { transform: translateY(-1px); box-shadow: 0 14px 30px rgba(0,0,0,0.10); }
+        .note { margin: 0 auto; max-width: 760px; text-align: center; color: #5b5b5b; font-size: 0.98rem; line-height: 1.75; }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Master of Science in International Tourism and Hospitality Management (MSITHM)</h1>
+        <p>Book listings for the MSITHM program are shown below.</p>
+    </header>
+    <main class="content">
+        <div class="viewer-wrap">
+            <object data="book%20listings/MASTER%20OF%20SCIENCE%20IN%20INTERNATIONAL%20TOURISM%20AND%20HOSPITALITY%20MANAGEMENT(MSITHM).pdf" type="application/pdf">
+                <p style="padding: 1.5rem;">Your browser does not support embedded PDFs. <a href="book%20listings/MASTER%20OF%20SCIENCE%20IN%20INTERNATIONAL%20TOURISM%20AND%20HOSPITALITY%20MANAGEMENT(MSITHM).pdf" target="_blank">Open the PDF in a new tab</a>.</p>
+            </object>
+        </div>
+        <p class="note">If the PDF is not visible, click the link above to open it separately.</p>
+        <a class="back-link" href="index.html">← Back to Home</a>
+    </main>
+</body>
+</html>

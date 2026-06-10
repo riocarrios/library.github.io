@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence D. Services and Utilization</title>
+    <link rel="stylesheet" href="header.css">
+    <style>
+        body { margin: 0; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f0f2f5; color: #1f1f1f; }
+        .page-header { padding: 2rem 1.5rem; text-align: center; background: #800000; color: #fff; box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+        .page-header h1 { margin: 0; font-size: clamp(1.9rem, 2.3vw, 2.6rem); letter-spacing: -0.03em; }
+        .page-header p { margin: 0.75rem auto 0; max-width: 760px; opacity: 0.88; line-height: 1.6; }
+        .content { max-width: 1300px; margin: 1.5rem auto 2rem; padding: 0 1.25rem; display: grid; gap: 1.1rem; }
+        .pdf-viewer { width: 100%; min-height: calc(100vh - 240px); border: none; border-radius: 24px; overflow: hidden; background: #fff; box-shadow: 0 22px 55px rgba(15, 23, 42, 0.12); }
+        .pdf-viewer object { display: block; width: 100%; height: 100%; }
+        .back-link { position: fixed; top: 20px; left: 20px; z-index: 1000; display: inline-flex; align-items: center; justify-content: center; width: fit-content; padding: 0.95rem 1.35rem; border-radius: 999px; background: #fff; border: 1px solid rgba(0,0,0,0.08); color: #800000; text-decoration: none; font-weight: 700; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .back-link:hover { transform: translateY(-1px); box-shadow: 0 14px 30px rgba(0,0,0,0.10); }
+        .note { margin: 0 auto; max-width: 760px; text-align: center; color: #5b5b5b; font-size: 0.98rem; line-height: 1.7; }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Evidence D. Services and Utilization</h1>
+        <p>View the services and utilization evidence document below.</p>
+    </header>
+    <main class="content">
+        <div class="pdf-viewer">
+            <object data="evidence/Services and Utilization.pdf" type="application/pdf">
+                <p>Your browser does not support embedded PDFs. <a href="evidence/Services and Utilization.pdf" target="_blank">Open the PDF in a new tab</a>.</p>
+            </object>
+        </div>
+        <a class="back-link" href="index.html">← Back to Home</a>
+    </main>
+</body>
+</html>
